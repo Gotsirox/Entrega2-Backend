@@ -1,0 +1,17 @@
+{
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  "editor.suggestSelection": "first",
+  "editor.tabCompletion": "on",
+  "editor.inlineSuggest.enabled": true,
+  "javascript.suggest.completeFunctionCalls": true,
+  "typescript.suggest.completeFunctionCalls": true,
+  "javascript.preferences.importModuleSpecifier": "shortest",
+  "files.autoSave": "afterDelay",
+  "git.ignoreLimitWarning": true,
+  "editor.inlineSuggest.suppressInSnippetMode": false,
+  "editor.inlineSuggest.showToolbar": "always"
+}

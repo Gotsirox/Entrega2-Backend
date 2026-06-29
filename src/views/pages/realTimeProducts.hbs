@@ -1,0 +1,32 @@
+<h1>Productos en Tiempo Real</h1>
+
+<h2>Agregar Producto</h2>
+<form id="addProductForm">
+    <input type="text" name="name" placeholder="Nombre" required>
+    <input type="text" name="description" placeholder="Descripción" required>
+    <input type="text" name="code" placeholder="Código" required>
+    <input type="number" name="price" placeholder="Precio" required>
+    <input type="number" name="stock" placeholder="Stock" required>
+    <input type="text" name="category" placeholder="Categoría" required>
+    <input type="text" name="thumbnails" placeholder="URLs de imágenes (separadas por coma)">
+    <button type="submit">Agregar</button>
+</form>
+
+
+
+<h2>Lista de Productos</h2>
+<ul id="productList">
+    {{#each products}}
+        <li id="product-{{this.id}}">
+            <strong>{{this.name}}</strong> - ${{this.price}}
+            <br>
+            <span>ID: {{this.id}} | Codigo: {{this.code}} | Stock: {{this.stock}} | Categoria: {{this.category}}</span>
+            <br>
+            <p>{{this.description}}</p>
+            <button onclick="deleteProduct('{{this.id}}')">Eliminar</button>
+        </li>
+    {{/each}}
+</ul>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/public/script.js"></script>

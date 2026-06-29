@@ -1,0 +1,63 @@
+[
+  {
+    "id": "0b9efbb4-6fe6-4e67-9713-512227201fca",
+    "products": [
+      {
+        "id": "0b9efbb4-6fe6-4e67-9713-512227201fca",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "47e88c0b-13f1-441d-a700-f1a7c9488bbe",
+    "products": [
+      {
+        "id": "0b9efbb4-6fe6-4e67-9713-512227201fca",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "fcfc42cc-a166-4601-8cbe-e2ac0bf07ae5",
+    "products": [
+      {
+        "id": "0b9efbb4-6fe6-4e67-9713-512227201frt",
+        "quantity": 9
+      },
+      {
+        "id": "1b1efbb1-1fe1-1e11-1111-111111111frt",
+        "quantity": 5
+      },
+      {
+        "id": "2b1efbb1-1fe1-1e11-1111-111111111frt",
+        "quantity": 2
+      },
+      {
+        "id": "3b1efbb1-1fe1-1e11-1111-111111111frt",
+        "quantity": 5
+      },
+      {
+        "id": "producto-id-prueba-4",
+        "quantity": 910
+      }
+    ]
+  },
+  {
+    "id": "88759b5a-d61d-4940-bd30-4e1ee0da0b98",
+    "products": [
+      {
+        "id": "0b9efbb4-6fe6-4e67-9713-512227201fca",
+        "quantity": 2
+      }
+    ]
+  },
+  {
+    "id": "f2819af3-0f07-4f74-974c-91b1762afefd",
+    "products": [
+      {
+        "id": "id-del-producto-prueba",
+        "quantity": 2333333
+      }
+    ]
+  }
+]

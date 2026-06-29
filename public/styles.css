@@ -1,0 +1,34 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+form {
+    margin-bottom: 20px;
+}
+
+form input {
+    display: block;
+    margin-bottom: 8px;
+    padding: 6px;
+    width: 300px;
+}
+
+form input[name="thumbnails"] {
+    width: 400px;
+}
+
+form button {
+    padding: 6px 12px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    border: 1px solid #ccc;
+    margin-bottom: 8px;
+    padding: 10px;
+}

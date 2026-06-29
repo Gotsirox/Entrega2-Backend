@@ -1,0 +1,45 @@
+[
+  {
+    "id": "564576cc-36cd-4c0c-9b09-939f8f80ce76",
+    "name": "Producto de prueba6",
+    "description": "Descripción del producto de prueba6",
+    "code": "PRUEBA005",
+    "price": 219.99,
+    "status": true,
+    "stock": 12,
+    "category": "Categoría de prueba6",
+    "thumbnails": [
+      "url323123211",
+      "url2321321321",
+      "url332321"
+    ]
+  },
+  {
+    "id": "a488c415-8093-4b90-82da-52b46676ccb7",
+    "name": "manzana",
+    "description": "una fruta noble",
+    "code": "pruba21510",
+    "price": 20,
+    "stock": 5,
+    "category": "Frutas",
+    "thumbnails": [
+      "url1",
+      "url2",
+      "url3"
+    ]
+  },
+  {
+    "id": "41651ede-04d5-4bb7-94d3-8cb5ca2d2f6b",
+    "name": "dassda",
+    "description": "dasda",
+    "code": "dasda",
+    "price": 21412,
+    "stock": 1241,
+    "category": "fasfa",
+    "thumbnails": [
+      "dsadsa",
+      " dasdas",
+      "dasdsa"
+    ]
+  }
+]
